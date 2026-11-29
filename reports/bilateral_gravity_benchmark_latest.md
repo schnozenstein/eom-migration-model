@@ -1,6 +1,6 @@
 # Bilateral gravity benchmark
 
-Run: 2026-11-28T225020Z
+Run: 2026-11-29T231241Z
 Status: skipped_no_material_change
 New Eurostat pair-year keys: 0
 Revised Eurostat pair-year keys: 0
