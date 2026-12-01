@@ -1,11 +1,11 @@
 {
-  "workflow_run_id": "46321593291",
-  "etl_run_id": "2026-11-29T230848Z",
+  "workflow_run_id": "46600692199",
+  "etl_run_id": "2026-12-01T074415Z",
   "etl_outcome": "success",
   "workflow_event": "schedule",
   "scheduled_cron_utc": "17 17 * * *",
   "refresh_manifest_matches_workflow_run": true,
-  "generated_at_utc": "2026-11-29T23:12:38.386094+00:00",
+  "generated_at_utc": "2026-12-01T07:48:35.873930+00:00",
   "source_records": 66,
   "source_failures_or_unknown_status": 1,
   "numeric_source_rows_fetched_sum_across_endpoints": 1197798,
@@ -40,10 +40,10 @@
   "source_lineage_unique_source_ids": 66,
   "source_lineage_duplicate_source_id_rows": 0,
   "source_lineage_ids_unique": true,
-  "source_lineage_current_sha256": "209bc5da856d0a7e964c3d839e58b2d40e6bd2a8e2c164e9a8c13ba061241027",
+  "source_lineage_current_sha256": "221fb9f5d310651395d27b9bdd476d1292cdc1c698338ca537ee6ce63128476b",
   "legacy_source_lineage_registry_path": "metadata/source_lineage_2026-10-13.csv",
   "legacy_source_lineage_registry_rows": 8,
   "legacy_source_lineage_registry_status": "preserved_legacy_registry",
   "output_path": "outputs/source_retrieval_audit.csv",
-  "output_sha256": "0262a0dfe0cf432d0180407bd6ffd07e2184e72f81e3290a3c635874e19c7add"
+  "output_sha256": "330222fc28d9db5527663f2da36fa6ebafb4f2219a2088c8757b8ed36f48c940"
 }
