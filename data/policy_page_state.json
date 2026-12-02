@@ -1,63 +1,63 @@
 {
   "https://www.canada.ca/en/immigration-refugees-citizenship/news.html": {
-    "content_sha256": "5a9d1b178b314428078faf67da374207cf00e116b34093c9025730b09611d69d",
-    "last_checked_utc": "2026-12-01T07:46:50.363609+00:00",
+    "content_sha256": "f06b068b1f04ff61a21566736c8ef8fd38dabe5d6cef7e392052fe3919a566e3",
+    "last_checked_utc": "2026-12-02T14:29:51.850019+00:00",
     "country": "Canada",
     "label": "IRCC Express Entry news",
     "final_url": "https://www.canada.ca/en/immigration-refugees-citizenship/news.html"
   },
   "https://www.gov.uk/government/organisations/uk-visas-and-immigration": {
-    "content_sha256": "7de8ba3d5a040d84771ffe6148fb15e2f536f30b0f5753d75636a062f95947d9",
-    "last_checked_utc": "2026-12-01T07:46:50.616336+00:00",
+    "content_sha256": "74e347fa12f708e9e5cd4fc0c1179a28bd208d144b1a8a40247d74453b086810",
+    "last_checked_utc": "2026-12-02T14:29:52.036401+00:00",
     "country": "United Kingdom",
     "label": "UK immigration policy news",
     "final_url": "https://www.gov.uk/government/organisations/uk-visas-and-immigration"
   },
   "https://immi.homeaffairs.gov.au/news-media/archive": {
-    "content_sha256": "de29fd4d159bddfaf5b43eadfad966943564cfabb7b9fc1f87b0a494ca648e7c",
-    "last_checked_utc": "2026-12-01T07:46:51.087589+00:00",
+    "content_sha256": "4b219a4a460ea0129d17a0abcda5588aaa323107a8c1bc7910fc7ea4291db253",
+    "last_checked_utc": "2026-12-02T14:29:52.615016+00:00",
     "country": "Australia",
     "label": "Department of Home Affairs immigration news",
     "final_url": "https://immi.homeaffairs.gov.au/news-media/archive"
   },
   "https://www.immigration.govt.nz/about-us/news-centre/": {
-    "content_sha256": "9f0cd5ef3fac8f78bfc4103ed4f88900b8147aa312579b6a0135bd31691c578d",
-    "last_checked_utc": "2026-12-01T07:46:51.280849+00:00",
+    "content_sha256": "bcb4da69c49f1473dca0426a119ad00b718e5da9b5b9f22c56f1c4b45ddcc581",
+    "last_checked_utc": "2026-12-02T14:29:53.267431+00:00",
     "country": "New Zealand",
     "label": "Immigration New Zealand news",
     "final_url": "https://www.immigration.govt.nz/about-us/news-centre/"
   },
   "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/": {
-    "content_sha256": "ec2e24edc417cd43240884b948c01f5e8f760332abe45bb05d3f7000154e6835",
-    "last_checked_utc": "2026-12-01T07:46:53.658507+00:00",
+    "content_sha256": "edc15b00f819e2272f24c80ddf6cc3c693f1152c597d1462ef46a976569a871d",
+    "last_checked_utc": "2026-12-02T14:29:54.576435+00:00",
     "country": "Ireland",
     "label": "Employment permits current processing dates",
     "final_url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/"
   },
   "https://www.mom.gov.sg/passes-and-permits": {
-    "content_sha256": "fc52d1611b23b42c3cf1d9ec39cc4c0fa155e1f78909f8416bf53e5e6a09fca9",
-    "last_checked_utc": "2026-12-01T07:46:54.320174+00:00",
+    "content_sha256": "cd31352fa421dc553d8be30253d2ae826a5c62402af47f79f42c130df7ed3e48",
+    "last_checked_utc": "2026-12-02T14:29:55.536860+00:00",
     "country": "Singapore",
     "label": "Ministry of Manpower work passes",
     "final_url": "https://www.mom.gov.sg/passes-and-permits"
   },
   "https://www.moj.go.jp/isa/": {
-    "content_sha256": "80431dab549b2412b4b962615817ef291ba4bf735d99f2d39446cf0bc1165ad5",
-    "last_checked_utc": "2026-12-01T07:46:56.387031+00:00",
+    "content_sha256": "12a59bd760ddc812f7b1483593da128882472d4b66b5b27caa8216520d8426f6",
+    "last_checked_utc": "2026-12-02T14:29:57.037888+00:00",
     "country": "Japan",
     "label": "Immigration Services Agency",
     "final_url": "https://www.moj.go.jp/isa/"
   },
   "https://www.migration.gv.at/en/welcome/": {
     "content_sha256": "209499a57bc8e27a1ba9acb4efae6a47ea97023931bbdc8496a5a4a85cdad1c9",
-    "last_checked_utc": "2026-12-01T07:46:57.618588+00:00",
+    "last_checked_utc": "2026-12-02T14:29:58.513042+00:00",
     "country": "Austria",
     "label": "Austrian Federal Government migration portal",
     "final_url": "https://www.migration.gv.at/en/welcome/"
   },
   "https://www.immd.gov.hk/eng/press/press_releases.html": {
     "content_sha256": "aef6148b61ce83c59df64415dce4018c7330339ff526c130443ae2c5b288ad38",
-    "last_checked_utc": "2026-12-01T07:46:54.730238+00:00",
+    "last_checked_utc": "2026-12-02T14:29:55.974357+00:00",
     "country": "Hong Kong",
     "label": "Immigration Department press releases",
     "final_url": "https://www.immd.gov.hk/eng/press/press_releases.html"
@@ -77,8 +77,8 @@
     "final_url": "https://inclusion.gob.es/comunicacion/noticias"
   },
   "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx": {
-    "content_sha256": "85d700b2e9c2aa39a32778b2820b38dd76d3fa18d797c1ece3d211a372c41a9e",
-    "last_checked_utc": "2026-12-01T07:46:59.012590+00:00",
+    "content_sha256": "e270029381408082a554f71b4960a3e4d2dfead63d92445e41d4e925d427745b",
+    "last_checked_utc": "2026-12-02T14:30:00.263310+00:00",
     "country": "Spain",
     "label": "La Moncloa press releases — Inclusion, Social Security and Migration",
     "final_url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx"
@@ -91,22 +91,22 @@
     "final_url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system"
   },
   "https://www.sem.admin.ch/en/press-releases": {
-    "content_sha256": "dafa7aa02def6a89e7345bf83ff9f865fb0929302e74f2d17464ae57ad29da3e",
-    "last_checked_utc": "2026-12-01T07:46:56.701643+00:00",
+    "content_sha256": "36ac1cd34a466afdbf64297a691c2c9ee4c07c0956a87a07e416715c4c253773",
+    "last_checked_utc": "2026-12-02T14:29:57.322523+00:00",
     "country": "Switzerland",
     "label": "State Secretariat for Migration press releases",
     "final_url": "https://www.sem.admin.ch/en/press-releases"
   },
   "https://www.gov.pl/web/udsc-en/": {
-    "content_sha256": "8aa79c7ddcddfdf5a8d9538a94f436483892b51fac57530964cdc71e0f7b25de",
-    "last_checked_utc": "2026-12-01T07:47:00.410604+00:00",
+    "content_sha256": "ed4bcd8b274eb2d3091d6e84ad60dcad11c747b4437f1bee5c1abe242f2f6cb1",
+    "last_checked_utc": "2026-12-02T14:30:01.453125+00:00",
     "country": "Poland",
     "label": "Office for Foreigners — immigration and residence news",
     "final_url": "https://www.gov.pl/web/udsc-en/"
   },
   "https://www.gov.pl/web/family": {
     "content_sha256": "335d03d9eeaec1811368cfc8c951fba60c3a9bd92ff8c0ecb9e0373a9452c4e0",
-    "last_checked_utc": "2026-12-01T07:47:00.922973+00:00",
+    "last_checked_utc": "2026-12-02T14:30:02.468176+00:00",
     "country": "Poland",
     "label": "Ministry of Family, Labour and Social Policy — foreign-worker policy news",
     "final_url": "https://www.gov.pl/web/family"
