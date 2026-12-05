@@ -1,15 +1,15 @@
 {
-  "workflow_run_id": "47450519127",
-  "etl_run_id": "2026-12-04T235620Z",
+  "workflow_run_id": "47581400527",
+  "etl_run_id": "2026-12-05T231603Z",
   "etl_outcome": "success",
   "workflow_event": "schedule",
   "scheduled_cron_utc": "17 17 * * *",
   "refresh_manifest_matches_workflow_run": true,
-  "generated_at_utc": "2026-12-04T23:58:16.284430+00:00",
+  "generated_at_utc": "2026-12-05T23:17:20.774120+00:00",
   "source_records": 66,
   "source_failures_or_unknown_status": 0,
-  "numeric_source_rows_fetched_sum_across_endpoints": 1197774,
-  "numeric_normalized_rows_sum_across_primary_datasets": 789812,
+  "numeric_source_rows_fetched_sum_across_endpoints": 1202514,
+  "numeric_normalized_rows_sum_across_primary_datasets": 791315,
   "rows_carried_forward_after_failed_fetches": 0,
   "derived_rows_excluded_from_numeric_totals": true,
   "panel_rows": 170240,
@@ -40,10 +40,10 @@
   "source_lineage_unique_source_ids": 66,
   "source_lineage_duplicate_source_id_rows": 0,
   "source_lineage_ids_unique": true,
-  "source_lineage_current_sha256": "f1ca28c277f7034eb9b00258412225e1ecd7abc5ebf2e37fc58d9d4d6457ee2c",
+  "source_lineage_current_sha256": "6b73b121e9dcab48eeb79a4e7cb5b8ef09046aaaa8c59bcffc4e1c2cd88d99d2",
   "legacy_source_lineage_registry_path": "metadata/source_lineage_2026-10-13.csv",
   "legacy_source_lineage_registry_rows": 8,
   "legacy_source_lineage_registry_status": "preserved_legacy_registry",
   "output_path": "outputs/source_retrieval_audit.csv",
-  "output_sha256": "0a6c6f26d92a45a5835be3ee7cc5e7f3903fb6e5910d3302ca93c7a3d7cb82b1"
+  "output_sha256": "1cdcff7d85ca009247d85365479748801aed22a5f98225eb3831c38b6ffd7c2f"
 }
