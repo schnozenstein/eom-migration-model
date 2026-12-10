@@ -1,8 +1,8 @@
 {
-  "workflow_run_id": "48214537791",
-  "etl_run_id": "2026-12-09T023813Z",
+  "workflow_run_id": "48490899765",
+  "etl_run_id": "2026-12-10T065323Z",
   "etl_outcome": "success",
-  "generated_at_utc": "2026-12-09T02:48:05.289304+00:00",
+  "generated_at_utc": "2026-12-10T07:02:27.299892+00:00",
   "baseline_available": true,
   "policy_pages_checked": 13,
   "content_changed_pages": 9,
