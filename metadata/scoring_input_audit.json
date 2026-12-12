@@ -3,7 +3,7 @@
   "publisher": "World Bank",
   "source_type": "numeric_api",
   "status": "FAILED",
-  "retrieved_at_utc": "2026-12-11T08:35:03.788880+00:00",
+  "retrieved_at_utc": "2026-12-12T08:52:46.426381+00:00",
   "publication_release_date": "not exposed by the Indicators API response",
   "observation_period_start": 2010,
   "observation_period_end_requested": 2026,
@@ -27,7 +27,7 @@
     "https://api.worldbank.org/v2/country/SAU;SGP;SWE;THA;TUR;TWN;USA;VNM;ZAF/indicator/NY.GDP.PCAP.PP.KD?date=2010%3A2026&format=json&per_page=20000&page=1",
     "https://api.worldbank.org/v2/country/SAU;SGP;SWE;THA;TUR;TWN;USA;VNM;ZAF/indicator/PA.NUS.PPP?date=2010%3A2026&format=json&per_page=20000&page=1"
   ],
-  "error": "HTTPError: 400 Client Error: Bad Request for url: https://api.worldbank.org/v2/country/SAU;SGP;SWE;THA;TUR;TWN;USA;VNM;ZAF/indicator/PA.NUS.PRVT.PP?date=2010%3A2026&format=json&per_page=20000&page=1",
+  "error": "RetryError: HTTPSConnectionPool(host='api.worldbank.org', port=443): Max retries exceeded with url: /v2/country/DEU;DNK;ESP;FIN;FRA;GBR;GRC;HKG;IDN;IND;IRL;ISR/indicator/PA.NUS.PRVT.PP?date=2010%3A2026&format=json&per_page=20000&page=1 (Caused by ResponseError('too many 502 error responses'))",
   "counted_in_numeric_totals": false,
   "note": "Separate scoring-panel fetch failed; previous normalized scoring input was not overwritten."
 }

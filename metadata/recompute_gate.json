@@ -1,12 +1,12 @@
 {
   "backtest_changed": false,
   "bilateral_code_changed": false,
-  "generated_at_utc": "2026-12-11T08:41:12.422142+00:00",
+  "generated_at_utc": "2026-12-12T09:14:06.909402+00:00",
   "oecd_changed": false,
   "primary_changed": false,
   "recompute_required": false,
   "scoring_input_outcome": "failure",
   "skip_reason": "scoring_input_refresh_failed; model calculations skipped rather than using stale scoring inputs",
   "status": "blocked_scoring_input_refresh_failed",
-  "workflow_run_id": "48745650767"
+  "workflow_run_id": "48953922740"
 }

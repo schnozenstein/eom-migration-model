@@ -1,6 +1,6 @@
 {
-  "workflow_run_id": "48745650767",
-  "generated_at_utc": "2026-12-11T08:41:28.858112+00:00",
+  "workflow_run_id": "48953922740",
+  "generated_at_utc": "2026-12-12T09:14:23.405516+00:00",
   "recompute_outcome": "skipped",
   "ranking_status": "NOT_RECOMPUTED",
   "recompute_required": false,
@@ -21,7 +21,7 @@
   "removed_destinations": null,
   "data_cutoff": 2025,
   "scoring_version": "equal-weight macro proxy; not a calibrated migration probability",
-  "code_version": "1970dc807cba787f4f08a9c0ed4e3e78fbab5f74",
+  "code_version": "53a958ed8bd8aaf1e3fc9939bf05a2845396156c",
   "output_path": "outputs/macro_ranking_delta.csv",
   "notes": "Ranking was not recomputed because the scoring-input refresh or change gate was blocked. The prior validated ranking was retained; consult skip_reason and the source-retrieval audit before using it as current."
 }
