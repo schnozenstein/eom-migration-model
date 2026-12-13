@@ -1,10 +1,10 @@
 {
-  "workflow_run_id": "48953922740",
-  "generated_at_utc": "2026-12-12T09:14:23.405516+00:00",
-  "recompute_outcome": "skipped",
-  "ranking_status": "NOT_RECOMPUTED",
+  "workflow_run_id": "49078740805",
+  "generated_at_utc": "2026-12-13T07:00:21.282031+00:00",
+  "recompute_outcome": "skipped_no_material_change",
+  "ranking_status": "SKIPPED_NO_MATERIAL_CHANGE",
   "recompute_required": false,
-  "skip_reason": "scoring_input_refresh_failed; model calculations skipped rather than using stale scoring inputs",
+  "skip_reason": "no_new_validated_primary_scoring_or_backtest_values_or_model_change",
   "last_validated_ranking_run_id": "44955413214",
   "last_validated_ranking_data_year": 2025,
   "previous_ranking_available": true,
@@ -21,7 +21,7 @@
   "removed_destinations": null,
   "data_cutoff": 2025,
   "scoring_version": "equal-weight macro proxy; not a calibrated migration probability",
-  "code_version": "53a958ed8bd8aaf1e3fc9939bf05a2845396156c",
+  "code_version": "781486fcca5bd556124b84cf3b4364b5ae347cb2",
   "output_path": "outputs/macro_ranking_delta.csv",
-  "notes": "Ranking was not recomputed because the scoring-input refresh or change gate was blocked. The prior validated ranking was retained; consult skip_reason and the source-retrieval audit before using it as current."
+  "notes": "Ranking and model fitting were intentionally skipped because no validated primary scoring input, matured outcome, or model-specification change was detected. The prior validated ranking and its original timestamp are retained. No score/rank comparison was performed."
 }
