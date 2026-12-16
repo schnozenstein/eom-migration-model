@@ -3,19 +3,19 @@
   "baseline_workflow_url": "https://github.com/schnozenstein/eom-migration-model/actions/runs/44955413214",
   "bootstrap_reason": "Input/code fingerprints captured from the latest verified successful primary and OECD-enhanced rankings before change-driven gating.",
   "bootstrapped_at_utc": "2026-11-22T03:16:35.349197+00:00",
-  "last_bilateral_retrieval_status": "skipped_no_material_change_source_unavailable",
-  "last_checked_at_utc": "2026-12-16T08:06:16.447381+00:00",
+  "last_bilateral_retrieval_status": "skipped_no_material_change",
+  "last_checked_at_utc": "2026-12-16T23:36:34.713869+00:00",
   "last_outcomes": {
     "bilateral": "success",
-    "oecd": "skipped",
-    "primary": "skipped"
+    "oecd": "success",
+    "primary": "success"
   },
   "last_successful": {
     "backtest": {
       "code_sha256": "509151f2c93f5e974fdadb918ae2d8d91031eeea51941faa642b6c66ba4091aa",
-      "input_sha256": "82ad405afb64c2884742251c66e923d3a9462d2bbb7e120ea3787ac21b2fb867",
+      "input_sha256": "97a55fde60f8f23e6c09e29ce1b30fe9a6cdc70698119dca617cb5828198cc10",
       "rows": 704,
-      "workflow_run_id": "44955413214"
+      "workflow_run_id": "49931393046"
     },
     "bilateral": {
       "benchmark_status": "completed",
@@ -26,20 +26,20 @@
     },
     "oecd": {
       "code_sha256": "75856a06b7c14f671d5d11ca2ec7eb1b1be356437a139ca01452ceb3e295dce8",
-      "input_sha256": "9216cc76169f75d96d51bd6ebfc4313c4375ced035645e87778020c3ce9b0ba4",
+      "input_sha256": "add62f793979f412051f0edd73a318d8ea68b18e8ae03a75816275cf88a71b8a",
       "oecd_feature_sha256": "78cfe321d7681491263f4d5196bf8b8d3526d8abf2189d6671e9a535d5a4f27f",
-      "population_sha256": "d36208c4440bd17ce03413478d0c33b3c78af5e3ae80942ea2cacfc913cf9535",
+      "population_sha256": "925b2971e68e68b34db82b909433dc402b7624ed57c237911c64de8a2a112259",
       "rows": 1090,
-      "workflow_run_id": "44955413214"
+      "workflow_run_id": "49931393046"
     },
     "primary": {
       "code_sha256": "8e094db2e9487dd054eb9a72a334254bdf2b1b57a38ad8ee1dc15405b9e4ac75",
-      "input_sha256": "e219cfad780feb57be5de4b19a44313728d09291e6120c755be9bc0f0990e8f4",
+      "input_sha256": "0d9542422c5a0429394f2f909bcd794162b6740c3ef2431282adc22291dae852",
       "latest_year": 2025,
       "rows": 44,
-      "workflow_run_id": "44955413214"
+      "workflow_run_id": "49931393046"
     }
   },
-  "last_workflow_run_id": "49749507545",
+  "last_workflow_run_id": "49931393046",
   "schema_version": 1
 }

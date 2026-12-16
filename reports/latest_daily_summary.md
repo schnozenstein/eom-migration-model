@@ -1,26 +1,26 @@
 # EOM Daily Research Report
 
-> Generated: 2026-12-16 08:06 UTC
+> Generated: 2026-12-16 23:37 UTC
 
 ## 1. Executive summary
 
 - **Workflow trigger:** schedule; configured UTC schedule 17 17 * * *.
-- **Latest refresh run:** `2026-12-16T080434Z`
+- **Latest refresh run:** `2026-12-16T232635Z`
 - **ETL manifest matches this workflow run:** Yes
 - **Full ETL step outcome:** success
-- **Macro ranking step outcome:** skipped_no_material_change
-- **Change-driven recomputation gate:** no_material_change; primary changed No; backtest changed No; OECD-enhanced changed No; reason no_new_validated_primary_scoring_or_backtest_values_or_model_change.
-- **Last validated primary ranking:** workflow run 44955413214; comparison year 2025.
-- **Scoring-panel retrieval:** SUCCESS; 7744 rows; 7730 numeric; 14 missing; 0 duplicate natural keys.
+- **Macro ranking step outcome:** success
+- **Change-driven recomputation gate:** material_change_detected; primary changed Yes; backtest changed Yes; OECD-enhanced changed Yes; reason eligible input/model change detected or no skip required.
+- **Last validated primary ranking:** workflow run 49931393046; comparison year 2025.
+- **Scoring-panel retrieval:** SUCCESS; 7744 rows; 7734 numeric; 10 missing; 0 duplicate natural keys.
 - **Freshness warning:** 1 indicator(s) require attention: NY.GDP.TOTL.RT.ZS (2021; STALE_OR_SLOW_RELEASE)
-- **Refresh timestamp:** 2026-12-16T08:04:34.576021+00:00
-- **World Bank observations fetched:** 170240
-- **World Bank indicator requests:** 40 succeeded; 0 failed
-- **Normalized WDI panel:** 170240 current rows; 3200 aggregate rows use stable non-ISO3 source keys
-- **Persistent WDI revision ledger:** 170240 rows; 0 new keys; 0 value revisions; 170240 unchanged observations skipped
+- **Refresh timestamp:** 2026-12-16T23:26:35.531767+00:00
+- **World Bank observations fetched:** 136192
+- **World Bank indicator requests:** 32 succeeded; 8 failed
+- **Normalized WDI panel:** 170240 current rows; 2560 aggregate rows use stable non-ISO3 source keys
+- **Persistent WDI revision ledger:** 170547 rows; 0 new keys; 307 value revisions; 135885 unchanged observations skipped
 - **WDI history migration this run:** No; 0 rows restored from archived raw snapshots
 - **Macro scoring input:** `data/raw/world_bank_macro_focus.csv` (7744 rows; fetched during this run; separate 11-indicator destination input)
-- **Brazil World Bank extract:** 640 fresh Brazil indicator-year rows
+- **Brazil World Bank extract:** 512 fresh Brazil indicator-year rows
 - **Eurostat total migration flows:** 2 series succeeded; 0 failed; 1035 observed annual cells across up to 44 reporting geographies
 - **UNHCR forced-displacement extract:** SUCCESS; 377285 retained focus/origin rows
 - **UN DESA migrant-stock tables:** 3 of 3 files succeeded; 0 failed; 235632 normalized rows
@@ -29,19 +29,19 @@
 - **Brazil OBMigra official source page:** SUCCESS (catalogue monitor only; report tables are not numerically parsed)
 - **Policy pages:** 13 succeeded; 0 failed
 - **Freshness dashboard:** 39 recent; 1 requiring attention out of 40 indicators
-- **Macro ranking recomputed in this run:** No
-- **Ranking delta audit:** SKIPPED_NO_MATERIAL_CHANGE; data cutoff 2025; None score changes and None rank changes across 45 destinations; 42 scored and 3 unscored; skip reason no_new_validated_primary_scoring_or_backtest_values_or_model_change.
-- **Consolidated source-retrieval audit:** 66 source records; 0 failed/unknown statuses; validation PASS.
-- **Numeric source rows fetched:** 1202514 across endpoints; 791315 normalized rows retained. These are source-record counts, not unique people.
+- **Macro ranking recomputed in this run:** Yes
+- **Ranking delta audit:** RECOMPUTED; data cutoff 2025; 42 score changes and 34 rank changes across 45 destinations; 43 scored and 2 unscored; skip reason none.
+- **Consolidated source-retrieval audit:** 66 source records; 8 failed/unknown statuses; validation PASS_WITH_WARNINGS.
+- **Numeric source rows fetched:** 1168466 across endpoints; 757267 normalized rows retained. These are source-record counts, not unique people.
 - **Panel validation:** 0 duplicate WDI natural keys; 28940 missing values (16.9995% of panel cells).
-- **Cross-source natural-key audit:** 0 duplicate-key rows across audited tables; audit validation PASS.
+- **Cross-source natural-key audit:** 0 duplicate-key rows across audited tables; audit validation PASS_WITH_WARNINGS.
 - **Source lineage registry:** 66 current source records; 66 unique source IDs; 0 duplicate source-ID rows; legacy registry status preserved_legacy_registry (not overwritten).
 - **Retrieval timestamp fallbacks:** 1 row(s) use the explicit ETL-run timestamp because a source-specific timestamp was not applicable or exposed; blank timestamp rows after fallback: 0.
-- **Policy-event delta:** 0 confirmed events; 9 page-content changes requiring review; 0 failed/unknown pages. Hash changes are not policy-event confirmation.
+- **Policy-event delta:** 0 confirmed events; 8 page-content changes requiring review; 0 failed/unknown pages. Hash changes are not policy-event confirmation.
 - **Prediction/outcome ledger:** 0 production forecasts; 8352 versioned country-year outcomes; 0 forecast-outcome matches; 0 new outcomes and 0 revisions.
 - **Prior WDI history recovery:** 7296 rows recovered from archived raw snapshots during the one-time migration; current run rebuild: No.
-- **Macro ranking comparison year:** Not reported
-- **Destinations scored / total:** Not reported / 45
+- **Macro ranking comparison year:** 2025
+- **Destinations scored / total:** 43 / 45
 - **Forecast issued during refresh:** No
 
 Source refresh and model reranking are separate steps. Check the ranking status and comparison year above before treating this as a new ranking.
@@ -60,60 +60,60 @@ This is the latest stored macro-proxy ranking, not a personalised migration reco
 
 | Rank | Destination | Year | Macro score |
 |---:|---|---:|---:|
-| 1.0 | Singapore | 2025 | -7.011 |
-| 2.0 | Japan | 2025 | -4.344 |
-| 3.0 | Norway | 2025 | -3.828 |
-| 4.0 | Hong Kong | 2025 | -3.752 |
-| 5.0 | New Zealand | 2025 | -3.513 |
-| 6.0 | Ireland | 2025 | -3.347 |
-| 7.0 | South Korea | 2025 | -3.218 |
-| 8.0 | Australia | 2025 | -2.830 |
-| 9.0 | Denmark | 2025 | -2.784 |
-| 10.0 | Netherlands | 2025 | -2.748 |
-| 11.0 | Switzerland | 2025 | -2.725 |
-| 12.0 | Czechia | 2025 | -2.678 |
-| 13.0 | Finland | 2025 | -2.229 |
-| 14.0 | Sweden | 2025 | -2.175 |
-| 15.0 | Canada | 2025 | -2.091 |
-| 16.0 | Germany | 2025 | -1.642 |
-| 17.0 | Poland | 2025 | -1.526 |
-| 18.0 | Austria | 2025 | -1.484 |
-| 19.0 | Malaysia | 2025 | -1.326 |
-| 20.0 | Saudi Arabia | 2025 | -0.908 |
-| 21.0 | United Kingdom | 2025 | -0.852 |
-| 22.0 | Belgium | 2025 | -0.655 |
-| 23.0 | Portugal | 2025 | -0.312 |
-| 24.0 | Italy | 2025 | 0.144 |
-| 25.0 | United States | 2025 | 0.378 |
-| 26.0 | France | 2025 | 0.596 |
-| 27.0 | Chile | 2025 | 0.893 |
-| 28.0 | Spain | 2025 | 1.325 |
-| 29.0 | Thailand | 2025 | 1.846 |
-| 30.0 | Vietnam | 2025 | 1.933 |
-| 31.0 | Israel | 2025 | 1.938 |
-| 32.0 | China | 2025 | 2.059 |
-| 33.0 | Greece | 2025 | 2.216 |
-| 34.0 | Indonesia | 2025 | 3.225 |
-| 35.0 | India | 2025 | 3.594 |
-| 36.0 | Philippines | 2025 | 3.878 |
-| 37.0 | Türkiye | 2025 | 4.418 |
-| 38.0 | Mexico | 2025 | 4.547 |
-| 39.0 | Peru | 2025 | 4.631 |
-| 40.0 | Brazil | 2025 | 4.635 |
-| 41.0 | Colombia | 2025 | 5.604 |
-| 42.0 | South Africa | 2025 | 10.115 |
+| 1.0 | Singapore | 2025 | -6.988 |
+| 2.0 | Japan | 2025 | -4.302 |
+| 3.0 | Norway | 2025 | -3.779 |
+| 4.0 | Hong Kong | 2025 | -3.708 |
+| 5.0 | New Zealand | 2025 | -3.464 |
+| 6.0 | Ireland | 2025 | -3.248 |
+| 7.0 | South Korea | 2025 | -3.175 |
+| 8.0 | United Arab Emirates | 2025 | -2.979 |
+| 9.0 | Australia | 2025 | -2.782 |
+| 10.0 | Denmark | 2025 | -2.751 |
+| 11.0 | Netherlands | 2025 | -2.692 |
+| 12.0 | Switzerland | 2025 | -2.665 |
+| 13.0 | Czechia | 2025 | -2.617 |
+| 14.0 | Finland | 2025 | -2.191 |
+| 15.0 | Sweden | 2025 | -2.131 |
+| 16.0 | Canada | 2025 | -2.034 |
+| 17.0 | Germany | 2025 | -1.601 |
+| 18.0 | Poland | 2025 | -1.469 |
+| 19.0 | Austria | 2025 | -1.431 |
+| 20.0 | Malaysia | 2025 | -1.268 |
+| 21.0 | Saudi Arabia | 2025 | -0.844 |
+| 22.0 | United Kingdom | 2025 | -0.788 |
+| 23.0 | Belgium | 2025 | -0.590 |
+| 24.0 | Portugal | 2025 | -0.161 |
+| 25.0 | Italy | 2025 | 0.218 |
+| 26.0 | United States | 2025 | 0.455 |
+| 27.0 | France | 2025 | 0.671 |
+| 28.0 | Chile | 2025 | 0.968 |
+| 29.0 | Spain | 2025 | 1.408 |
+| 30.0 | Thailand | 2025 | 1.930 |
+| 31.0 | Israel | 2025 | 2.015 |
+| 32.0 | Vietnam | 2025 | 2.022 |
+| 33.0 | China | 2025 | 2.148 |
+| 34.0 | Greece | 2025 | 2.303 |
+| 35.0 | Indonesia | 2025 | 3.317 |
+| 36.0 | India | 2025 | 3.665 |
+| 37.0 | Philippines | 2025 | 3.975 |
+| 38.0 | Türkiye | 2025 | 4.516 |
+| 39.0 | Mexico | 2025 | 4.656 |
+| 40.0 | Peru | 2025 | 4.740 |
+| 41.0 | Brazil | 2025 | 4.744 |
+| 42.0 | Colombia | 2025 | 5.715 |
+| 43.0 | South Africa | 2025 | 10.191 |
 
 ### Destination coverage
 
 - **Registered destinations:** 46
-- **Destinations scored in stored macro ranking:** 42
-- **Registered destinations not in stored ranking:** 4
+- **Destinations scored in stored macro ranking:** 43
+- **Registered destinations not in stored ranking:** 3
 
 | Destination | ID | Coverage note |
 |---|---|---|
 | Edinburgh | EDI | Nested city option; compare conditionally within the UK or in a hierarchical model |
 | Taiwan | TWN | not ranked: one or more required macro components are missing for comparison year; Added 2026-10-20; major advanced economy; World Bank WDI coverage is limited or absent for many indicators, so use official Taiwan national statistics and preserve source-specific coverage. |
-| United Arab Emirates | ARE | not ranked: one or more required macro components are missing for comparison year; Added 2026-10-20; major Gulf economy and migrant-labour destination; World Bank country code is ARE. |
 | Argentina | ARG | not ranked: one or more required macro components are missing for comparison year; Added 2026-10-20; major Latin American economy. |
 
 These destinations are registered but were not scored in the stored ranking. Registration or newly ingested source data does not automatically create a comparable score. Do not infer a rank for an unscored destination.
@@ -129,7 +129,7 @@ These destinations are registered but were not scored in the stored ranking. Reg
 
 | Metric | EOM / Ridge | Persistence baseline | Country-mean baseline |
 |---|---:|---:|---:|
-| Mean absolute error (MAE; lower is better) | Ridge: 4.022 | 2.363 | 2.804 |
+| Mean absolute error (MAE; lower is better) | Ridge: 4.024 | 2.364 | 2.804 |
 | Rank correlation (higher is better) | EOM: 0.515; Ridge: 0.438 | 0.806 | Not reported |
 
 **Interpretation:** These are historical, macro-level evaluation results, not a new forecast. The stored evaluation reports that persistence performs better than Ridge on MAE and rank correlation. Investigate baseline construction, sample comparability and forecast-time information availability before drawing strong conclusions.
@@ -217,47 +217,47 @@ Exact current-run URLs and per-source counts follow. Source-record totals are no
 
 | Source | Exact URL | Release/vintage | Observation period | Fetch status | Fetched / normalized | Inserted / updated / rejected | Duplicate keys / missing values |
 |---|---|---|---|---|---:|---:|---:|
-| WDI:BX.KLT.DINV.WD.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.WD.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.WD.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 372 |
-| WDI:BX.TRF.PWKR.CD.DT | [https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 693 |
-| WDI:FP.CPI.TOTL.ZG | [https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 548 |
-| WDI:GC.DOD.TOTL.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/GC.DOD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/GC.DOD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 3444 |
-| WDI:GE.EST | [https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=20000&page=1) | not exposed by endpoint | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 987 |
-| WDI:IT.NET.USER.ZS | [https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 840 |
-| WDI:NE.TRD.GNFS.ZS | [https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 728 |
-| WDI:NY.GDP.MKTP.KD.ZG | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 169 |
-| WDI:NY.GDP.MKTP.PP.CD | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.PP.CD?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.PP.CD?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 320 |
-| WDI:NY.GDP.PCAP.CD | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 149 |
-| WDI:NY.GDP.PCAP.PP.KD | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.PP.KD?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.PP.KD?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 327 |
-| WDI:NY.GDP.TOTL.RT.ZS | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.TOTL.RT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.TOTL.RT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2021 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 1189 |
-| WDI:PA.NUS.PPP | [https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PPP?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PPP?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 1065 |
-| WDI:PA.NUS.PRVT.PLI | [https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PLI?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PLI?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 1162 |
-| WDI:PA.NUS.PRVT.PP | [https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PP?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PP?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 1150 |
-| WDI:PV.EST | [https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV_EST?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV_EST?date=2010%3A2026&format=json&per_page=20000&page=1) | not exposed by endpoint | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 962 |
-| WDI:RQ.EST | [https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ_EST?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ_EST?date=2010%3A2026&format=json&per_page=20000&page=1) | not exposed by endpoint | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 987 |
-| WDI:SE.SEC.ENRR | [https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 1417 |
-| WDI:SE.TER.ENRR | [https://api.worldbank.org/v2/country/all/indicator/SE.TER.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SE.TER.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 1625 |
-| WDI:SE.XPD.TOTL.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 1394 |
-| WDI:SH.XPD.CHEX.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 882 |
-| WDI:SI.POV.GINI | [https://api.worldbank.org/v2/country/all/indicator/SI.POV.GINI?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SI.POV.GINI?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 3107 |
-| WDI:SL.EMP.TOTL.SP.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.EMP.TOTL.SP.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.EMP.TOTL.SP.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 510 |
-| WDI:SL.TLF.CACT.FE.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 510 |
-| WDI:SL.TLF.CACT.MA.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.MA.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.MA.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 510 |
-| WDI:SL.TLF.CACT.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 510 |
-| WDI:SL.UEM.1524.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.UEM.1524.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.UEM.1524.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 510 |
-| WDI:SL.UEM.TOTL.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 510 |
-| WDI:SM.POP.NETM | [https://api.worldbank.org/v2/country/all/indicator/SM.POP.NETM?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SM.POP.NETM?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 16 |
-| WDI:SP.DYN.CBRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 281 |
-| WDI:SP.DYN.CDRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 281 |
-| WDI:SP.DYN.IMRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 596 |
-| WDI:SP.DYN.LE00.FE.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.FE.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.FE.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 281 |
-| WDI:SP.DYN.LE00.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 281 |
-| WDI:SP.DYN.LE00.MA.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.MA.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.MA.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 281 |
-| WDI:SP.DYN.TFRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 281 |
-| WDI:SP.POP.1564.TO.ZS | [https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 16 |
-| WDI:SP.POP.GROW | [https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 17 |
-| WDI:SP.POP.TOTL | [https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 16 |
-| WDI:SP.URB.TOTL.IN.ZS | [https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 0 / 0 | 0 / 16 |
-| WDI:MACRO_FOCUS_SCORING_INPUT | [https://api.worldbank.org/v2/country/ARE;ARG;AUS;AUT;BEL;BRA;CAN;CHE;CHL;CHN;COL;CZE/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/ARE;ARG;AUS;AUT;BEL;BRA;CAN;CHE;CHL;CHN;COL;CZE/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=20000&page=1) | not exposed by the Indicators API response | 2010–2025 | SUCCESS (HTTP 200) | 7744 / 7744 | not tracked / not tracked / not tracked | 0 / 14 |
+| WDI:BX.KLT.DINV.WD.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.WD.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.WD.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 372 |
+| WDI:BX.TRF.PWKR.CD.DT | [https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 693 |
+| WDI:FP.CPI.TOTL.ZG | [https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 548 |
+| WDI:GC.DOD.TOTL.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/GC.DOD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/GC.DOD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 3444 |
+| WDI:GE.EST | [https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:IT.NET.USER.ZS | [https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 840 |
+| WDI:NE.TRD.GNFS.ZS | [https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 728 |
+| WDI:NY.GDP.MKTP.KD.ZG | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 169 |
+| WDI:NY.GDP.MKTP.PP.CD | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.PP.CD?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.PP.CD?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:NY.GDP.PCAP.CD | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 149 |
+| WDI:NY.GDP.PCAP.PP.KD | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.PP.KD?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.PP.KD?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:NY.GDP.TOTL.RT.ZS | [https://api.worldbank.org/v2/country/all/indicator/NY.GDP.TOTL.RT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.TOTL.RT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2021 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 1189 |
+| WDI:PA.NUS.PPP | [https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PPP?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PPP?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:PA.NUS.PRVT.PLI | [https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PLI?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PLI?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:PA.NUS.PRVT.PP | [https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PP?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PP?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:PV.EST | [https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV_EST?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV_EST?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:RQ.EST | [https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ_EST?date=2010%3A2026&format=json&per_page=1000&page=1](https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ_EST?date=2010%3A2026&format=json&per_page=1000&page=1) | not exposed by endpoint | —–2026 | FAILED | 0 / 0 | 0 / 307 / 0 | 0 / — |
+| WDI:SE.SEC.ENRR | [https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 1417 |
+| WDI:SE.TER.ENRR | [https://api.worldbank.org/v2/country/all/indicator/SE.TER.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SE.TER.ENRR?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 1625 |
+| WDI:SE.XPD.TOTL.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 1394 |
+| WDI:SH.XPD.CHEX.GD.ZS | [https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 882 |
+| WDI:SI.POV.GINI | [https://api.worldbank.org/v2/country/all/indicator/SI.POV.GINI?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SI.POV.GINI?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 3107 |
+| WDI:SL.EMP.TOTL.SP.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.EMP.TOTL.SP.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.EMP.TOTL.SP.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 510 |
+| WDI:SL.TLF.CACT.FE.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 510 |
+| WDI:SL.TLF.CACT.MA.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.MA.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.MA.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 510 |
+| WDI:SL.TLF.CACT.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 510 |
+| WDI:SL.UEM.1524.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.UEM.1524.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.UEM.1524.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 510 |
+| WDI:SL.UEM.TOTL.ZS | [https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-12-16 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 510 |
+| WDI:SM.POP.NETM | [https://api.worldbank.org/v2/country/all/indicator/SM.POP.NETM?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SM.POP.NETM?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 16 |
+| WDI:SP.DYN.CBRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 281 |
+| WDI:SP.DYN.CDRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 281 |
+| WDI:SP.DYN.IMRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 596 |
+| WDI:SP.DYN.LE00.FE.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.FE.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.FE.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 281 |
+| WDI:SP.DYN.LE00.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 281 |
+| WDI:SP.DYN.LE00.MA.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.MA.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.MA.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 281 |
+| WDI:SP.DYN.TFRT.IN | [https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2024 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 281 |
+| WDI:SP.POP.1564.TO.ZS | [https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 16 |
+| WDI:SP.POP.GROW | [https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 17 |
+| WDI:SP.POP.TOTL | [https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 16 |
+| WDI:SP.URB.TOTL.IN.ZS | [https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2010%3A2026&format=json&per_page=20000&page=1) | 2026-11-11 | 2010–2025 | SUCCESS (HTTP 200) | 4256 / 4256 | 0 / 307 / 0 | 0 / 16 |
+| WDI:MACRO_FOCUS_SCORING_INPUT | [https://api.worldbank.org/v2/country/ARE;ARG;AUS;AUT;BEL;BRA;CAN;CHE;CHL;CHN;COL;CZE/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=20000&page=1](https://api.worldbank.org/v2/country/ARE;ARG;AUS;AUT;BEL;BRA;CAN;CHE;CHL;CHN;COL;CZE/indicator/GOV_WGI_GE_EST?date=2010%3A2026&format=json&per_page=20000&page=1) | not exposed by the Indicators API response | 2010–2025 | SUCCESS (HTTP 200) | 7744 / 7744 | not tracked / not tracked / not tracked | 0 / 10 |
 | Eurostat:migr_emi2 | [https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_emi2?lang=EN&freq=A&unit=NR&age=TOTAL&agedef=REACH&sex=T&sinceTimePeriod=2010&untilTimePeriod=2026](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_emi2?lang=EN&freq=A&unit=NR&age=TOTAL&agedef=REACH&sex=T&sinceTimePeriod=2010&untilTimePeriod=2026) | not exposed by dataset API | 2010–2026 | SUCCESS (HTTP 200) | 748 / 748 | not tracked / not tracked / not tracked | 0 / 237 |
 | Eurostat:migr_imm8 | [https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_imm8?lang=EN&freq=A&unit=NR&age=TOTAL&agedef=REACH&sex=T&sinceTimePeriod=2010&untilTimePeriod=2026](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_imm8?lang=EN&freq=A&unit=NR&age=TOTAL&agedef=REACH&sex=T&sinceTimePeriod=2010&untilTimePeriod=2026) | not exposed by dataset API | 2010–2026 | SUCCESS (HTTP 200) | 629 / 629 | not tracked / not tracked / not tracked | 0 / 105 |
 | OECD:DSD_MIG@DF_MIG; official Explorer query selector .W.A.B11._T... | [https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG@DF_MIG,1.0/.W.A.B11._T...?startPeriod=2010&endPeriod=2026&dimensionAtObservation=AllDimensions&format=csvfilewithlabels](https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG@DF_MIG,1.0/.W.A.B11._T...?startPeriod=2010&endPeriod=2026&dimensionAtObservation=AllDimensions&format=csvfilewithlabels) | not exposed by endpoint | 2010–2024 | SUCCESS (HTTP 200) | 542 / 312 | not tracked / not tracked / not tracked | 0 / 0 |
@@ -269,19 +269,19 @@ Exact current-run URLs and per-source counts follow. Source-record totals are no
 | UN DESA:origin | [https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_origin.xlsx](https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_origin.xlsx) | 2024 dataset release; exact publication date not exposed by status file | 1990–2024 | SUCCESS (HTTP 200) | 5640 / 5640 | not tracked / not tracked / not tracked | 0 / 48 |
 | UN DESA:bilateral | [https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx](https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx) | 2024 dataset release; exact publication date not exposed by status file | 1990–2024 | SUCCESS (HTTP 200) | 224352 / 224352 | not tracked / not tracked / not tracked | 0 / 1 |
 | OBMigra:official_page_monitor | [https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/relatorios-obmigra/dados-consolidados/2025](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/relatorios-obmigra/dados-consolidados/2025) | not applicable | — | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Canada:IRCC Express Entry news | [https://www.canada.ca/en/immigration-refugees-citizenship/news.html](https://www.canada.ca/en/immigration-refugees-citizenship/news.html) | not extracted; manual event review required | 2026-12-16T08:05:29.127338+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:United Kingdom:UK immigration policy news | [https://www.gov.uk/government/organisations/uk-visas-and-immigration](https://www.gov.uk/government/organisations/uk-visas-and-immigration) | not extracted; manual event review required | 2026-12-16T08:05:29.362264+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Australia:Department of Home Affairs immigration news | [https://immi.homeaffairs.gov.au/news-media/archive](https://immi.homeaffairs.gov.au/news-media/archive) | not extracted; manual event review required | 2026-12-16T08:05:30.565693+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:New Zealand:Immigration New Zealand news | [https://www.immigration.govt.nz/about-us/news-centre/](https://www.immigration.govt.nz/about-us/news-centre/) | not extracted; manual event review required | 2026-12-16T08:05:31.502026+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Ireland:Employment permits current processing dates | [https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/) | not extracted; manual event review required | 2026-12-16T08:05:32.440110+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Singapore:Ministry of Manpower work passes | [https://www.mom.gov.sg/passes-and-permits](https://www.mom.gov.sg/passes-and-permits) | not extracted; manual event review required | 2026-12-16T08:05:33.788890+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Hong Kong:Immigration Department press releases | [https://www.immd.gov.hk/eng/press/press_releases.html](https://www.immd.gov.hk/eng/press/press_releases.html) | not extracted; manual event review required | 2026-12-16T08:05:34.648665+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Japan:Immigration Services Agency | [https://www.moj.go.jp/isa/](https://www.moj.go.jp/isa/) | not extracted; manual event review required | 2026-12-16T08:05:36.199459+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Switzerland:State Secretariat for Migration press releases | [https://www.sem.admin.ch/en/press-releases](https://www.sem.admin.ch/en/press-releases) | not extracted; manual event review required | 2026-12-16T08:05:36.475339+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Austria:Austrian Federal Government migration portal | [https://www.migration.gv.at/en/welcome/](https://www.migration.gv.at/en/welcome/) | not extracted; manual event review required | 2026-12-16T08:05:37.668226+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Spain:La Moncloa press releases — Inclusion, Social Security and Migration | [https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx) | not extracted; manual event review required | 2026-12-16T08:05:38.595801+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Poland:Office for Foreigners — immigration and residence news | [https://www.gov.pl/web/udsc-en/](https://www.gov.pl/web/udsc-en/) | not extracted; manual event review required | 2026-12-16T08:05:39.644680+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Poland:Ministry of Family, Labour and Social Policy — foreign-worker policy news | [https://www.gov.pl/web/family](https://www.gov.pl/web/family) | not extracted; manual event review required | 2026-12-16T08:05:41.002785+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Canada:IRCC Express Entry news | [https://www.canada.ca/en/immigration-refugees-citizenship/news.html](https://www.canada.ca/en/immigration-refugees-citizenship/news.html) | not extracted; manual event review required | 2026-12-16T23:30:34.603542+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:United Kingdom:UK immigration policy news | [https://www.gov.uk/government/organisations/uk-visas-and-immigration](https://www.gov.uk/government/organisations/uk-visas-and-immigration) | not extracted; manual event review required | 2026-12-16T23:30:34.880205+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Australia:Department of Home Affairs immigration news | [https://immi.homeaffairs.gov.au/news-media/archive](https://immi.homeaffairs.gov.au/news-media/archive) | not extracted; manual event review required | 2026-12-16T23:30:35.898216+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:New Zealand:Immigration New Zealand news | [https://www.immigration.govt.nz/about-us/news-centre/](https://www.immigration.govt.nz/about-us/news-centre/) | not extracted; manual event review required | 2026-12-16T23:30:36.442326+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Ireland:Employment permits current processing dates | [https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/) | not extracted; manual event review required | 2026-12-16T23:30:37.677344+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Singapore:Ministry of Manpower work passes | [https://www.mom.gov.sg/passes-and-permits](https://www.mom.gov.sg/passes-and-permits) | not extracted; manual event review required | 2026-12-16T23:30:39.059329+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Hong Kong:Immigration Department press releases | [https://www.immd.gov.hk/eng/press/press_releases.html](https://www.immd.gov.hk/eng/press/press_releases.html) | not extracted; manual event review required | 2026-12-16T23:30:39.922858+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Japan:Immigration Services Agency | [https://www.moj.go.jp/isa/](https://www.moj.go.jp/isa/) | not extracted; manual event review required | 2026-12-16T23:30:40.911128+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Switzerland:State Secretariat for Migration press releases | [https://www.sem.admin.ch/en/press-releases](https://www.sem.admin.ch/en/press-releases) | not extracted; manual event review required | 2026-12-16T23:30:41.165102+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Austria:Austrian Federal Government migration portal | [https://www.migration.gv.at/en/welcome/](https://www.migration.gv.at/en/welcome/) | not extracted; manual event review required | 2026-12-16T23:30:42.819689+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Spain:La Moncloa press releases — Inclusion, Social Security and Migration | [https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx) | not extracted; manual event review required | 2026-12-16T23:30:43.966733+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Poland:Office for Foreigners — immigration and residence news | [https://www.gov.pl/web/udsc-en/](https://www.gov.pl/web/udsc-en/) | not extracted; manual event review required | 2026-12-16T23:30:44.900176+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Poland:Ministry of Family, Labour and Social Policy — foreign-worker policy news | [https://www.gov.pl/web/family](https://www.gov.pl/web/family) | not extracted; manual event review required | 2026-12-16T23:30:46.026763+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
 | Derived:Brazil_WDI_subset | [multiple WDI indicator endpoints; see WDI indicator rows](multiple WDI indicator endpoints; see WDI indicator rows) | inherits WDI vintages; see indicator rows | 2010–2025 | DERIVED | 0 / 640 | not tracked / not tracked / not tracked | 0 / — |
 
 Hash changes on policy pages are review flags, not confirmed policy events. Supplemental tables retain raw snapshots, but not all yet have per-row revision ledgers. Country-year outcomes remain a fallback because a globally harmonized bilateral flow panel is not yet complete.
