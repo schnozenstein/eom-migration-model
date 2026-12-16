@@ -3,7 +3,7 @@
   "publisher": "World Bank",
   "source_type": "numeric_api",
   "status": "SUCCESS",
-  "retrieved_at_utc": "2026-12-15T13:20:05.457148+00:00",
+  "retrieved_at_utc": "2026-12-16T08:05:46.330676+00:00",
   "publication_release_date": "not exposed by the Indicators API response",
   "observation_period_start": 2010,
   "observation_period_end_requested": 2026,
@@ -122,7 +122,7 @@
     "https://api.worldbank.org/v2/country/SAU;SGP;SWE;THA;TUR;TWN;USA;VNM;ZAF/indicator/SP.POP.TOTL?date=2010%3A2026&format=json&per_page=20000&page=1"
   ],
   "normalized_output_path": "data/raw/world_bank_macro_focus.csv",
-  "normalized_output_sha256": "3092484a48280739f67556360b0eac35b044285294b51bd06c1a1886a0bbe59a",
+  "normalized_output_sha256": "a2f3ccd2491d038f51c1da3463bf6efbf4ad41476cf923a6a58ed08a7372d104",
   "counted_in_numeric_totals": false,
   "note": "This focus extract is a duplicate scoring view of WDI; it is audited separately and excluded from source-row totals to prevent double counting."
 }
