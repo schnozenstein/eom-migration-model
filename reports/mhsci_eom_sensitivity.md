@@ -12,11 +12,11 @@
 
 | Destination | Macro energy | MHSCI / 100 | Rank λ=0.25 | Rank λ=0.50 | Rank λ=1.00 |
 |---|---:|---:|---:|---:|---:|
-| New Zealand | -3.513 | 43.8 | 1 | 1 | 1 |
-| Australia | -2.830 | 62.5 | 2 | 2 | 2 |
-| Canada | -2.091 | 93.8 | 3 | 3 | 3 |
-| United Kingdom | -0.852 | 87.5 | 4 | 4 | 4 |
-| United States | 0.378 | 81.2 | 5 | 5 | 5 |
+| New Zealand | -3.464 | 43.8 | 1 | 1 | 1 |
+| Australia | -2.782 | 62.5 | 2 | 2 | 2 |
+| Canada | -2.034 | 93.8 | 3 | 3 | 3 |
+| United Kingdom | -0.788 | 87.5 | 4 | 4 | 4 |
+| United States | 0.455 | 81.2 | 5 | 5 | 5 |
 
 ## Interpretation and remaining gates
 
