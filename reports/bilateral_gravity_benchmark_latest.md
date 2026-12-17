@@ -1,13 +1,13 @@
 # Bilateral gravity benchmark
 
-Run: 2026-12-16T233613Z
-Status: skipped_no_material_change
+Run: 2026-12-17T212347Z
+Status: skipped_no_material_change_source_unavailable
 New Eurostat pair-year keys: 0
 Revised Eurostat pair-year keys: 0
 Unchanged observed pair-year keys: 120309
 Current flow-history rows: 120530
-CEPII source: SUCCESS
+CEPII source: FAILED
 
-Daily OD-flow and CEPII retrieval completed, but validated model inputs and model code were unchanged; no PPML fit or backtest was rerun.
+CEPII was unavailable, but no new bilateral flow rows or revisions were found; the previous validated benchmark was preserved.
 The previous validated benchmark outputs and metrics were preserved unchanged.
 This is a retrieval/freshness decision, not a new model result or causal estimate.

@@ -1,8 +1,6 @@
 {
-  "backtest_changed": true,
-  "backtest_reasons": [
-    "historical_features_or_matured_migration_outcomes_changed"
-  ],
+  "backtest_changed": false,
+  "backtest_reasons": [],
   "baseline_run_id": "44955413214",
   "bilateral_code_changed": false,
   "current_signatures": {
@@ -14,7 +12,7 @@
     "bilateral": {
       "code_sha256": "b7d62ba3339b43b5a61cce84ab2ed74531a29b26eb6ecd023e17ffcef9dc2302",
       "flow_history_sha256": "2f85663a0787d819df2bc795d94049b04596ed115e4f13cabb6239d1fe4ecb43",
-      "geodist_sha256": "legacy-fingerprint:51863ce2637441b5336d615b8582c1b2f3f882d84efd468c8495742ea40fb900"
+      "geodist_sha256": "1854825bab1abe7197f6e47295a7ced5f72c83bc95076768f733c4969ed86780"
     },
     "oecd": {
       "code_sha256": "75856a06b7c14f671d5d11ca2ec7eb1b1be356437a139ca01452ceb3e295dce8",
@@ -30,19 +28,14 @@
       "rows": 44
     }
   },
-  "generated_at_utc": "2026-12-16T23:36:11.360497+00:00",
-  "oecd_changed": true,
-  "oecd_reasons": [
-    "OECD_A1_A4_A6_or_WDI_population_inputs_changed",
-    "primary_WDI_baseline_changed"
-  ],
-  "primary_changed": true,
-  "primary_reasons": [
-    "latest_year_scoring_values_changed"
-  ],
-  "recompute_required": true,
+  "generated_at_utc": "2026-12-17T21:23:47.496828+00:00",
+  "oecd_changed": false,
+  "oecd_reasons": [],
+  "primary_changed": false,
+  "primary_reasons": [],
+  "recompute_required": false,
   "scoring_input_outcome": "success",
-  "skip_reason": "",
-  "status": "material_change_detected",
-  "workflow_run_id": "49931393046"
+  "skip_reason": "no_new_validated_primary_scoring_or_backtest_values_or_model_change",
+  "status": "no_material_change",
+  "workflow_run_id": "50158779297"
 }
