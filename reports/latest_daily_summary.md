@@ -1,11 +1,11 @@
 # EOM Daily Research Report
 
-> Generated: 2026-12-19 20:23 UTC
+> Generated: 2026-12-20 20:40 UTC
 
 ## 1. Executive summary
 
 - **Workflow trigger:** schedule; configured UTC schedule 17 17 * * *.
-- **Latest refresh run:** `2026-12-19T201629Z`
+- **Latest refresh run:** `2026-12-20T203500Z`
 - **ETL manifest matches this workflow run:** Yes
 - **Full ETL step outcome:** success
 - **Macro ranking step outcome:** skipped_no_material_change
@@ -13,7 +13,7 @@
 - **Last validated primary ranking:** workflow run 49931393046; comparison year 2025.
 - **Scoring-panel retrieval:** SUCCESS; 7744 rows; 7734 numeric; 10 missing; 0 duplicate natural keys.
 - **Freshness warning:** 1 indicator(s) require attention: NY.GDP.TOTL.RT.ZS (2021; STALE_OR_SLOW_RELEASE)
-- **Refresh timestamp:** 2026-12-19T20:16:29.869784+00:00
+- **Refresh timestamp:** 2026-12-20T20:35:00.299403+00:00
 - **World Bank observations fetched:** 170240
 - **World Bank indicator requests:** 40 succeeded; 0 failed
 - **Normalized WDI panel:** 170240 current rows; 3200 aggregate rows use stable non-ISO3 source keys
@@ -26,15 +26,15 @@
 - **UN DESA migrant-stock tables:** 3 of 3 files succeeded; 0 failed; 235632 normalized rows
 - **OECD migration database slice:** SUCCESS; 312 focus-country rows retained
 - **ILOSTAT migrant-labour indicators:** 3 succeeded; 0 failed; 6469 focus rows
-- **Brazil OBMigra official source page:** SUCCESS (catalogue monitor only; report tables are not numerically parsed)
+- **Brazil OBMigra official source page:** FAILED (catalogue monitor only; report tables are not numerically parsed)
 - **Policy pages:** 13 succeeded; 0 failed
 - **Freshness dashboard:** 39 recent; 1 requiring attention out of 40 indicators
 - **Macro ranking recomputed in this run:** No
 - **Ranking delta audit:** SKIPPED_NO_MATERIAL_CHANGE; data cutoff 2025; None score changes and None rank changes across 45 destinations; 43 scored and 2 unscored; skip reason no_new_validated_primary_scoring_or_backtest_values_or_model_change.
-- **Consolidated source-retrieval audit:** 66 source records; 0 failed/unknown statuses; validation PASS.
+- **Consolidated source-retrieval audit:** 66 source records; 1 failed/unknown statuses; validation PASS_WITH_WARNINGS.
 - **Numeric source rows fetched:** 1202533 across endpoints; 791315 normalized rows retained. These are source-record counts, not unique people.
 - **Panel validation:** 0 duplicate WDI natural keys; 27852 missing values (16.3604% of panel cells).
-- **Cross-source natural-key audit:** 0 duplicate-key rows across audited tables; audit validation PASS.
+- **Cross-source natural-key audit:** 0 duplicate-key rows across audited tables; audit validation PASS_WITH_WARNINGS.
 - **Source lineage registry:** 66 current source records; 66 unique source IDs; 0 duplicate source-ID rows; legacy registry status preserved_legacy_registry (not overwritten).
 - **Retrieval timestamp fallbacks:** 1 row(s) use the explicit ETL-run timestamp because a source-specific timestamp was not applicable or exposed; blank timestamp rows after fallback: 0.
 - **Policy-event delta:** 0 confirmed events; 8 page-content changes requiring review; 0 failed/unknown pages. Hash changes are not policy-event confirmation.
@@ -268,20 +268,20 @@ Exact current-run URLs and per-source counts follow. Source-record totals are no
 | UN DESA:destination | [https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_destination.xlsx](https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_destination.xlsx) | 2024 dataset release; exact publication date not exposed by status file | 1990–2024 | SUCCESS (HTTP 200) | 5640 / 5640 | not tracked / not tracked / not tracked | 0 / 48 |
 | UN DESA:origin | [https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_origin.xlsx](https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_origin.xlsx) | 2024 dataset release; exact publication date not exposed by status file | 1990–2024 | SUCCESS (HTTP 200) | 5640 / 5640 | not tracked / not tracked / not tracked | 0 / 48 |
 | UN DESA:bilateral | [https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx](https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx) | 2024 dataset release; exact publication date not exposed by status file | 1990–2024 | SUCCESS (HTTP 200) | 224352 / 224352 | not tracked / not tracked / not tracked | 0 / 1 |
-| OBMigra:official_page_monitor | [https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/relatorios-obmigra/dados-consolidados/2025](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/relatorios-obmigra/dados-consolidados/2025) | not applicable | — | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Canada:IRCC Express Entry news | [https://www.canada.ca/en/immigration-refugees-citizenship/news.html](https://www.canada.ca/en/immigration-refugees-citizenship/news.html) | not extracted; manual event review required | 2026-12-19T20:17:39.577769+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:United Kingdom:UK immigration policy news | [https://www.gov.uk/government/organisations/uk-visas-and-immigration](https://www.gov.uk/government/organisations/uk-visas-and-immigration) | not extracted; manual event review required | 2026-12-19T20:17:39.729518+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Australia:Department of Home Affairs immigration news | [https://immi.homeaffairs.gov.au/news-media/archive](https://immi.homeaffairs.gov.au/news-media/archive) | not extracted; manual event review required | 2026-12-19T20:17:40.006628+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:New Zealand:Immigration New Zealand news | [https://www.immigration.govt.nz/about-us/news-centre/](https://www.immigration.govt.nz/about-us/news-centre/) | not extracted; manual event review required | 2026-12-19T20:17:40.550585+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Ireland:Employment permits current processing dates | [https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/) | not extracted; manual event review required | 2026-12-19T20:17:41.114459+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Singapore:Ministry of Manpower work passes | [https://www.mom.gov.sg/passes-and-permits](https://www.mom.gov.sg/passes-and-permits) | not extracted; manual event review required | 2026-12-19T20:17:41.817784+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Hong Kong:Immigration Department press releases | [https://www.immd.gov.hk/eng/press/press_releases.html](https://www.immd.gov.hk/eng/press/press_releases.html) | not extracted; manual event review required | 2026-12-19T20:17:42.143802+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Japan:Immigration Services Agency | [https://www.moj.go.jp/isa/](https://www.moj.go.jp/isa/) | not extracted; manual event review required | 2026-12-19T20:17:43.253551+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Switzerland:State Secretariat for Migration press releases | [https://www.sem.admin.ch/en/press-releases](https://www.sem.admin.ch/en/press-releases) | not extracted; manual event review required | 2026-12-19T20:17:43.430921+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Austria:Austrian Federal Government migration portal | [https://www.migration.gv.at/en/welcome/](https://www.migration.gv.at/en/welcome/) | not extracted; manual event review required | 2026-12-19T20:17:44.404702+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Spain:La Moncloa press releases — Inclusion, Social Security and Migration | [https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx) | not extracted; manual event review required | 2026-12-19T20:17:45.263553+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Poland:Office for Foreigners — immigration and residence news | [https://www.gov.pl/web/udsc-en/](https://www.gov.pl/web/udsc-en/) | not extracted; manual event review required | 2026-12-19T20:17:46.513175+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
-| PolicyPage:Poland:Ministry of Family, Labour and Social Policy — foreign-worker policy news | [https://www.gov.pl/web/family](https://www.gov.pl/web/family) | not extracted; manual event review required | 2026-12-19T20:17:47.270959+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| OBMigra:official_page_monitor | [https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/relatorios-obmigra/dados-consolidados/2025](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/relatorios-obmigra/dados-consolidados/2025) | not applicable | — | FAILED | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Canada:IRCC Express Entry news | [https://www.canada.ca/en/immigration-refugees-citizenship/news.html](https://www.canada.ca/en/immigration-refugees-citizenship/news.html) | not extracted; manual event review required | 2026-12-20T20:36:10.855094+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:United Kingdom:UK immigration policy news | [https://www.gov.uk/government/organisations/uk-visas-and-immigration](https://www.gov.uk/government/organisations/uk-visas-and-immigration) | not extracted; manual event review required | 2026-12-20T20:36:11.108826+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Australia:Department of Home Affairs immigration news | [https://immi.homeaffairs.gov.au/news-media/archive](https://immi.homeaffairs.gov.au/news-media/archive) | not extracted; manual event review required | 2026-12-20T20:36:11.767171+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:New Zealand:Immigration New Zealand news | [https://www.immigration.govt.nz/about-us/news-centre/](https://www.immigration.govt.nz/about-us/news-centre/) | not extracted; manual event review required | 2026-12-20T20:36:12.224734+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Ireland:Employment permits current processing dates | [https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/) | not extracted; manual event review required | 2026-12-20T20:36:13.162984+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Singapore:Ministry of Manpower work passes | [https://www.mom.gov.sg/passes-and-permits](https://www.mom.gov.sg/passes-and-permits) | not extracted; manual event review required | 2026-12-20T20:36:14.012084+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Hong Kong:Immigration Department press releases | [https://www.immd.gov.hk/eng/press/press_releases.html](https://www.immd.gov.hk/eng/press/press_releases.html) | not extracted; manual event review required | 2026-12-20T20:36:14.451637+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Japan:Immigration Services Agency | [https://www.moj.go.jp/isa/](https://www.moj.go.jp/isa/) | not extracted; manual event review required | 2026-12-20T20:36:15.995847+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Switzerland:State Secretariat for Migration press releases | [https://www.sem.admin.ch/en/press-releases](https://www.sem.admin.ch/en/press-releases) | not extracted; manual event review required | 2026-12-20T20:36:16.428905+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Austria:Austrian Federal Government migration portal | [https://www.migration.gv.at/en/welcome/](https://www.migration.gv.at/en/welcome/) | not extracted; manual event review required | 2026-12-20T20:36:18.403195+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Spain:La Moncloa press releases — Inclusion, Social Security and Migration | [https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/index.aspx) | not extracted; manual event review required | 2026-12-20T20:36:19.313702+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Poland:Office for Foreigners — immigration and residence news | [https://www.gov.pl/web/udsc-en/](https://www.gov.pl/web/udsc-en/) | not extracted; manual event review required | 2026-12-20T20:36:20.992236+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
+| PolicyPage:Poland:Ministry of Family, Labour and Social Policy — foreign-worker policy news | [https://www.gov.pl/web/family](https://www.gov.pl/web/family) | not extracted; manual event review required | 2026-12-20T20:36:21.852728+00:00 | SUCCESS (HTTP 200) | 0 / 0 | not tracked / not tracked / not tracked | — / — |
 | Derived:Brazil_WDI_subset | [multiple WDI indicator endpoints; see WDI indicator rows](multiple WDI indicator endpoints; see WDI indicator rows) | inherits WDI vintages; see indicator rows | 2010–2025 | DERIVED | 0 / 640 | not tracked / not tracked / not tracked | 0 / — |
 
 Hash changes on policy pages are review flags, not confirmed policy events. Supplemental tables retain raw snapshots, but not all yet have per-row revision ledgers. Country-year outcomes remain a fallback because a globally harmonized bilateral flow panel is not yet complete.
