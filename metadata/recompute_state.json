@@ -4,7 +4,7 @@
   "bootstrap_reason": "Input/code fingerprints captured from the latest verified successful primary and OECD-enhanced rankings before change-driven gating.",
   "bootstrapped_at_utc": "2026-11-22T03:16:35.349197+00:00",
   "last_bilateral_retrieval_status": "skipped_no_material_change",
-  "last_checked_at_utc": "2026-12-22T00:03:50.377182+00:00",
+  "last_checked_at_utc": "2026-12-22T22:00:17.545445+00:00",
   "last_outcomes": {
     "bilateral": "success",
     "oecd": "skipped",
@@ -40,6 +40,6 @@
       "workflow_run_id": "49931393046"
     }
   },
-  "last_workflow_run_id": "50926323707",
+  "last_workflow_run_id": "51180213961",
   "schema_version": 1
 }

@@ -1,41 +1,41 @@
 indicator_code,indicator_name,latest_observation_year,countries_with_latest_year,observed_rows,last_retrieval_utc,freshness_status
-BX.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net inflows (% of GDP)",2025,242,3894,2026-12-21T23:35:10.825786+00:00,RECENT
-BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",2025,199,3598,2026-12-21T23:35:03.505324+00:00,RECENT
-FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2025,216,3708,2026-12-21T23:34:57.588496+00:00,RECENT
-GC.DOD.TOTL.GD.ZS,"Central government debt, total (% of GDP)",2025,14,830,2026-12-21T23:35:11.183795+00:00,RECENT
-GE.EST,Government Effectiveness - Governance estimate (approx. -2.5 to +2.5),2025,205,3269,2026-12-21T23:34:57.313576+00:00,RECENT
-IT.NET.USER.ZS,Individuals using the Internet (% of population),2025,94,3703,2026-12-21T23:35:03.398715+00:00,RECENT
-NE.TRD.GNFS.ZS,Trade (% of GDP),2025,200,3539,2026-12-21T23:35:15.474619+00:00,RECENT
-NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2025,246,4099,2026-12-21T23:34:57.494986+00:00,RECENT
-NY.GDP.MKTP.PP.CD,"GDP, PPP (current international $)",2025,242,3947,2026-12-21T23:34:58.003029+00:00,RECENT
-NY.GDP.PCAP.CD,GDP per capita (current US$),2025,246,4119,2026-12-21T23:35:02.966575+00:00,RECENT
-NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2025,242,3938,2026-12-21T23:34:57.625486+00:00,RECENT
-NY.GDP.TOTL.RT.ZS,Total natural resources rents (% of GDP),2021,245,3067,2026-12-21T23:35:15.645888+00:00,STALE_OR_SLOW_RELEASE
-PA.NUS.PPP,"PPP conversion factor, GDP (LCU per international $)",2025,194,3200,2026-12-21T23:34:57.191153+00:00,RECENT
-PA.NUS.PRVT.PLI,Price level index (Households and NPISHs Final consumption expenditure),2025,167,3091,2026-12-21T23:34:57.717764+00:00,RECENT
-PA.NUS.PRVT.PP,"PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",2025,167,3102,2026-12-21T23:34:57.961185+00:00,RECENT
-PV.EST,Political Stability - Governance estimate (approx. -2.5 to +2.5),2025,207,3294,2026-12-21T23:35:58.248432+00:00,RECENT
-RQ.EST,Regulatory Quality - Governance estimate (approx. -2.5 to +2.5),2025,205,3269,2026-12-21T23:34:56.958564+00:00,RECENT
-SE.SEC.ENRR,"School enrollment, secondary (% gross)",2025,112,3039,2026-12-21T23:35:03.976734+00:00,RECENT
-SE.TER.ENRR,"School enrollment, tertiary (% gross)",2025,106,2919,2026-12-21T23:35:04.008006+00:00,RECENT
-SE.XPD.TOTL.GD.ZS,"Government expenditure on education, total (% of GDP)",2025,88,3055,2026-12-21T23:35:03.195649+00:00,RECENT
-SH.XPD.CHEX.GD.ZS,Current health expenditure (% of GDP),2024,24,3374,2026-12-21T23:35:04.204594+00:00,RECENT
-SI.POV.GINI,Gini index,2025,4,1149,2026-12-21T23:35:10.351361+00:00,RECENT
-SL.EMP.TOTL.SP.ZS,"Employment to population ratio, 15+, total (%) (modeled ILO estimate)",2025,230,3746,2026-12-21T23:35:03.435020+00:00,RECENT
-SL.TLF.CACT.FE.ZS,"Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",2025,230,3746,2026-12-21T23:35:14.448290+00:00,RECENT
-SL.TLF.CACT.MA.ZS,"Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",2025,230,3746,2026-12-21T23:35:15.169197+00:00,RECENT
-SL.TLF.CACT.ZS,"Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)",2025,230,3746,2026-12-21T23:35:03.305669+00:00,RECENT
-SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",2025,230,3746,2026-12-21T23:35:11.220615+00:00,RECENT
-SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2025,230,3746,2026-12-21T23:34:53.425785+00:00,RECENT
-SM.POP.NETM,Net migration,2025,265,4240,2026-12-21T23:34:57.392431+00:00,RECENT
-SP.DYN.CBRT.IN,"Birth rate, crude (per 1,000 people)",2024,265,3975,2026-12-21T23:35:15.813645+00:00,RECENT
-SP.DYN.CDRT.IN,"Death rate, crude (per 1,000 people)",2024,265,3975,2026-12-21T23:35:15.861023+00:00,RECENT
-SP.DYN.IMRT.IN,"Mortality rate, infant (per 1,000 live births)",2024,244,3660,2026-12-21T23:35:10.656653+00:00,RECENT
-SP.DYN.LE00.FE.IN,"Life expectancy at birth, female (years)",2024,265,3975,2026-12-21T23:35:10.910716+00:00,RECENT
-SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2024,265,3975,2026-12-21T23:34:57.825478+00:00,RECENT
-SP.DYN.LE00.MA.IN,"Life expectancy at birth, male (years)",2024,265,3975,2026-12-21T23:35:11.031477+00:00,RECENT
-SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)",2024,265,3975,2026-12-21T23:35:10.623914+00:00,RECENT
-SP.POP.1564.TO.ZS,Population ages 15-64 (% of total population),2025,265,4240,2026-12-21T23:35:03.364476+00:00,RECENT
-SP.POP.GROW,Population growth (annual %),2025,265,4239,2026-12-21T23:35:10.586071+00:00,RECENT
-SP.POP.TOTL,"Population, total",2025,265,4240,2026-12-21T23:34:57.279848+00:00,RECENT
-SP.URB.TOTL.IN.ZS,Urban population (% of total population),2025,265,4240,2026-12-21T23:35:03.680999+00:00,RECENT
+BX.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net inflows (% of GDP)",2025,242,3894,2026-12-22T21:57:49.895657+00:00,RECENT
+BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",2025,199,3598,2026-12-22T21:57:48.989055+00:00,RECENT
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2025,216,3708,2026-12-22T21:57:48.590453+00:00,RECENT
+GC.DOD.TOTL.GD.ZS,"Central government debt, total (% of GDP)",2025,14,830,2026-12-22T21:57:50.042507+00:00,RECENT
+GE.EST,Government Effectiveness - Governance estimate (approx. -2.5 to +2.5),2025,205,3269,2026-12-22T21:57:48.326519+00:00,RECENT
+IT.NET.USER.ZS,Individuals using the Internet (% of population),2025,94,3703,2026-12-22T21:57:49.253902+00:00,RECENT
+NE.TRD.GNFS.ZS,Trade (% of GDP),2025,200,3539,2026-12-22T21:57:49.880879+00:00,RECENT
+NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2025,246,4099,2026-12-22T21:57:48.567600+00:00,RECENT
+NY.GDP.MKTP.PP.CD,"GDP, PPP (current international $)",2025,242,3947,2026-12-22T21:57:48.307646+00:00,RECENT
+NY.GDP.PCAP.CD,GDP per capita (current US$),2025,246,4119,2026-12-22T21:57:48.805768+00:00,RECENT
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",2025,242,3938,2026-12-22T21:57:48.255378+00:00,RECENT
+NY.GDP.TOTL.RT.ZS,Total natural resources rents (% of GDP),2021,245,3067,2026-12-22T21:57:50.088719+00:00,STALE_OR_SLOW_RELEASE
+PA.NUS.PPP,"PPP conversion factor, GDP (LCU per international $)",2025,194,3200,2026-12-22T21:57:48.045283+00:00,RECENT
+PA.NUS.PRVT.PLI,Price level index (Households and NPISHs Final consumption expenditure),2025,167,3091,2026-12-22T21:57:48.370093+00:00,RECENT
+PA.NUS.PRVT.PP,"PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",2025,167,3102,2026-12-22T21:57:48.237267+00:00,RECENT
+PV.EST,Political Stability - Governance estimate (approx. -2.5 to +2.5),2025,207,3294,2026-12-22T21:57:48.448357+00:00,RECENT
+RQ.EST,Regulatory Quality - Governance estimate (approx. -2.5 to +2.5),2025,205,3269,2026-12-22T21:57:48.288725+00:00,RECENT
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",2025,112,3039,2026-12-22T21:57:49.203663+00:00,RECENT
+SE.TER.ENRR,"School enrollment, tertiary (% gross)",2025,106,2919,2026-12-22T21:57:48.998906+00:00,RECENT
+SE.XPD.TOTL.GD.ZS,"Government expenditure on education, total (% of GDP)",2025,88,3055,2026-12-22T21:57:49.425324+00:00,RECENT
+SH.XPD.CHEX.GD.ZS,Current health expenditure (% of GDP),2024,24,3374,2026-12-22T21:57:49.722473+00:00,RECENT
+SI.POV.GINI,Gini index,2025,4,1149,2026-12-22T21:57:49.170268+00:00,RECENT
+SL.EMP.TOTL.SP.ZS,"Employment to population ratio, 15+, total (%) (modeled ILO estimate)",2025,230,3746,2026-12-22T21:57:48.900887+00:00,RECENT
+SL.TLF.CACT.FE.ZS,"Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",2025,230,3746,2026-12-22T21:57:49.772230+00:00,RECENT
+SL.TLF.CACT.MA.ZS,"Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",2025,230,3746,2026-12-22T21:57:49.883278+00:00,RECENT
+SL.TLF.CACT.ZS,"Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)",2025,230,3746,2026-12-22T21:57:48.900073+00:00,RECENT
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",2025,230,3746,2026-12-22T21:57:49.700585+00:00,RECENT
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2025,230,3746,2026-12-22T21:57:48.467729+00:00,RECENT
+SM.POP.NETM,Net migration,2025,265,4240,2026-12-22T21:57:48.642131+00:00,RECENT
+SP.DYN.CBRT.IN,"Birth rate, crude (per 1,000 people)",2024,265,3975,2026-12-22T21:57:50.056417+00:00,RECENT
+SP.DYN.CDRT.IN,"Death rate, crude (per 1,000 people)",2024,265,3975,2026-12-22T21:57:50.000214+00:00,RECENT
+SP.DYN.IMRT.IN,"Mortality rate, infant (per 1,000 live births)",2024,244,3660,2026-12-22T21:57:49.471282+00:00,RECENT
+SP.DYN.LE00.FE.IN,"Life expectancy at birth, female (years)",2024,265,3975,2026-12-22T21:57:49.549840+00:00,RECENT
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2024,265,3975,2026-12-22T21:57:48.861551+00:00,RECENT
+SP.DYN.LE00.MA.IN,"Life expectancy at birth, male (years)",2024,265,3975,2026-12-22T21:57:49.572723+00:00,RECENT
+SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)",2024,265,3975,2026-12-22T21:57:49.326686+00:00,RECENT
+SP.POP.1564.TO.ZS,Population ages 15-64 (% of total population),2025,265,4240,2026-12-22T21:57:49.047759+00:00,RECENT
+SP.POP.GROW,Population growth (annual %),2025,265,4239,2026-12-22T21:57:49.401213+00:00,RECENT
+SP.POP.TOTL,"Population, total",2025,265,4240,2026-12-22T21:57:48.690807+00:00,RECENT
+SP.URB.TOTL.IN.ZS,Urban population (% of total population),2025,265,4240,2026-12-22T21:57:49.197529+00:00,RECENT
