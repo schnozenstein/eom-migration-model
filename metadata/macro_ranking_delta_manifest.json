@@ -1,6 +1,6 @@
 {
-  "workflow_run_id": "51180213961",
-  "generated_at_utc": "2026-12-22T22:00:16.344035+00:00",
+  "workflow_run_id": "51447361788",
+  "generated_at_utc": "2026-12-23T22:14:10.989326+00:00",
   "recompute_outcome": "skipped_no_material_change",
   "ranking_status": "SKIPPED_NO_MATERIAL_CHANGE",
   "recompute_required": false,
@@ -21,7 +21,7 @@
   "removed_destinations": null,
   "data_cutoff": 2025,
   "scoring_version": "equal-weight macro proxy; not a calibrated migration probability",
-  "code_version": "d2054ecf3b2892e959e64edca53d01b9923b27f6",
+  "code_version": "618fb083030ca412ded1dcaa4ed068c88c32a2fe",
   "output_path": "outputs/macro_ranking_delta.csv",
   "notes": "Ranking and model fitting were intentionally skipped because no validated primary scoring input, matured outcome, or model-specification change was detected. The prior validated ranking and its original timestamp are retained. No score/rank comparison was performed."
 }
