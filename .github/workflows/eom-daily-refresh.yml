@@ -1,51 +1,7 @@
 name: EOM Daily Refresh
 
 on:
-  push:
-    branches: ["main"]
-    paths:
-      - "scripts/refresh_eom_data.py"
-      - "scripts/rebuild_wdi_history_from_snapshots.py"
-      - "scripts/create_daily_summary.py"
-      - "scripts/build_source_retrieval_audit.py"
-      - "scripts/build_policy_event_delta.py"
-      - "scripts/maintain_prediction_ledger.py"
-      - "scripts/build_macro_ranking_delta.py"
-      - "scripts/detect_material_changes.py"
-      - "scripts/run_bilateral_gravity_benchmark.py"
-      - "requirements.txt"
-      - "RESEARCH_PROGRAM.md"
-      - "tests/test_incremental_ledgers.py"
-      - "src/eom_empirical/**"
-      - "data/destinations.csv"
-      - "data/historical_destination_year_panel.csv"
-      - "LIVE_DATA_PIPELINE.md"
-      - "tests/**"
-      - ".github/workflows/eom-daily-refresh.yml"
   workflow_dispatch:
-  pull_request:
-    paths:
-      - "scripts/refresh_eom_data.py"
-      - "scripts/rebuild_wdi_history_from_snapshots.py"
-      - "scripts/create_daily_summary.py"
-      - "scripts/build_source_retrieval_audit.py"
-      - "scripts/build_policy_event_delta.py"
-      - "scripts/maintain_prediction_ledger.py"
-      - "scripts/build_macro_ranking_delta.py"
-      - "scripts/detect_material_changes.py"
-      - "scripts/run_bilateral_gravity_benchmark.py"
-      - "requirements.txt"
-      - "RESEARCH_PROGRAM.md"
-      - "tests/test_incremental_ledgers.py"
-      - "src/eom_empirical/**"
-      - "data/destinations.csv"
-      - "data/historical_destination_year_panel.csv"
-      - "LIVE_DATA_PIPELINE.md"
-      - "tests/**"
-      - ".github/workflows/eom-daily-refresh.yml"
-  schedule:
-    # Shift overnight UTC so the observed 6.5–8h GitHub schedule queue delay still completes before the 11:15 IST audit.
-    - cron: "17 17 * * *"
 
 concurrency:
   # Prevent scheduled and push-triggered refreshes from committing to main simultaneously.
