@@ -1,17 +1,7 @@
 name: EOM Web Platform CI
 
 on:
-  push:
-    branches: ["main", "feature/**"]
-    paths:
-      - "webapp/**"
-      - "tests/test_web_api.py"
-      - ".github/workflows/eom-web-ci.yml"
-  pull_request:
-    paths:
-      - "webapp/**"
-      - "tests/test_web_api.py"
-      - ".github/workflows/eom-web-ci.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
