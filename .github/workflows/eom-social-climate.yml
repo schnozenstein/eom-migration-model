@@ -1,24 +1,7 @@
 name: EOM Social-Climate Sensitivity
 
 on:
-  push:
-    branches: ["main"]
-    paths:
-      - "scripts/build_mhsci.py"
-      - "scripts/build_mhsci_eom_sensitivity.py"
-      - "data/mhsci_initial_evidence.csv"
-      - "tests/test_mhsci*.py"
-      - ".github/workflows/eom-social-climate.yml"
-  pull_request:
-    paths:
-      - "scripts/build_mhsci.py"
-      - "scripts/build_mhsci_eom_sensitivity.py"
-      - "data/mhsci_initial_evidence.csv"
-      - "tests/test_mhsci*.py"
-      - ".github/workflows/eom-social-climate.yml"
   workflow_dispatch:
-  schedule:
-    - cron: "47 6 * * *"
 
 permissions:
   contents: write
